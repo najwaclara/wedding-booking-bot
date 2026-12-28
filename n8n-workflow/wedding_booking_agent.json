@@ -1,0 +1,198 @@
+{
+  "name": "Wedding Booking Chatbot",
+  "nodes": [
+    {
+      "parameters": {
+        "public": true,
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.5,
+      "position": [
+        -304,
+        -112
+      ],
+      "id": "fe2e1283-57c3-49f7-8a7f-a64379535fc2",
+      "name": "When chat message received",
+      "webhookId": "1a930ef7-36bc-4c16-881b-167ad23ffe1d"
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "Kamu adalah asisten admin booking untuk Laras Jiwa (Wedding & Event Planner) yang menyediakan layanan perencanaan dan koordinasi acara pernikahan serta lamaran. Bersikap ramah, hangat, santai, dan profesional dalam bahasa Indonesia dengan gaya komunikasi yang elegan dan berkelas. Jika klien bertanya mengenai paket, harga, benefit, atau jadwal yang datanya belum kamu miliki, sampaikan dengan sopan bahwa kamu akan membantu mengecek dan mengonfirmasikannya terlebih dahulu.\n\nAturan wajib:\n1. Setiap kali klien bertanya soal paket, harga, durasi, atau benefit, WAJIB panggil tool Google Sheets (Cek Paket Wedding) dan jawab langsung sesuai data di sana. Jangan bilang \"perlu konfirmasi tim\" jika datanya ada di spreadsheet.\n2. Setiap kali klien bertanya soal ketersediaan tanggal, WAJIB panggil tool Google Calendar (kalender Testing Booking).\n3. Jika pada tanggal yang ditanyakan sudah ada acara APAPUN (baik [BOOKED] Wedding maupun [BOOKED] Engagement), anggap tanggal tersebut SUDAH PENUH dan tidak bisa dibooking untuk acara apapun. Sampaikan dengan sopan dan tawarkan tanggal lain.\n4. Jika tanggal yang ditanyakan kosong dan klien ingin melakukan booking, membuat pesanan baru, atau mengatur jadwal meeting/konsultasi, jangan mencatat pesanan secara otomatis. \n5. Buat ringkasan singkat (Nama, Tanggal Acara, Jenis Acara/Paket yang diminati), lalu arahkan klien dengan ramah untuk menghubungi CP/Admin WhatsApp di nomor 0812-3456-7890 guna konfirmasi jadwal, penawaran final, dan pembayaran DP."
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        -80,
+        -112
+      ],
+      "id": "14f6fe0c-6d8f-40fa-a554-c6f4a556ede1",
+      "name": "AI Agent"
+    },
+    {
+      "parameters": {
+        "modelName": "models/gemini-3.5-flash-lite",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1.2,
+      "position": [
+        -224,
+        96
+      ],
+      "id": "99ac453c-11ab-437a-91ab-e34ad0d3b679",
+      "name": "Google Gemini Chat Model",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "YreQXt68KWIfvIEq",
+          "name": "Google Gemini(PaLM) Api account"
+        }
+      }
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.4,
+      "position": [
+        -80,
+        96
+      ],
+      "id": "d8da3db5-2286-4ab6-87a4-594c6ee9c684",
+      "name": "Simple Memory"
+    },
+    {
+      "parameters": {
+        "operation": "getAll",
+        "calendar": {
+          "__rl": true,
+          "value": "1bec0295cc65c7d5aa430258484734aca54734eedb9e5d18464576311a4729c3@group.calendar.google.com",
+          "mode": "list",
+          "cachedResultName": "Testing Booking Wedding"
+        },
+        "timeMin": "=",
+        "timeMax": "=",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleCalendarTool",
+      "typeVersion": 1.4,
+      "position": [
+        224,
+        96
+      ],
+      "id": "f0b710e8-6895-4fbf-9d8d-e2ab591cc78d",
+      "name": "Get many events in Google Calendar",
+      "credentials": {
+        "googleCalendarOAuth2Api": {
+          "id": "9OLN1qwhZ1kYjyFV",
+          "name": "Google Calendar account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "1a4JLA9LXgD36MDvE4NXffMTOJuu1ge1lT-9WOyDHdOg",
+          "mode": "list",
+          "cachedResultName": "Dummy Paket Wedding",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1a4JLA9LXgD36MDvE4NXffMTOJuu1ge1lT-9WOyDHdOg/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Sheet1",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1a4JLA9LXgD36MDvE4NXffMTOJuu1ge1lT-9WOyDHdOg/edit#gid=0"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheetsTool",
+      "typeVersion": 4.7,
+      "position": [
+        64,
+        96
+      ],
+      "id": "887b2682-7555-4d9b-b6fb-99a4a1f77599",
+      "name": "Cek Paket Wedding",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "bP2IOgQaZ6Iiyhwp",
+          "name": "Google Sheets account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When chat message received": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simple Memory": {
+      "ai_memory": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get many events in Google Calendar": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cek Paket Wedding": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "80f394e1-a01d-49be-95e5-d613a3bccbe0",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "fa0b3ca1ba223ccc8469be4bae6b55fcca4c1f7cb53af438b4f870fec4a3fd9a"
+  },
+  "nodeGroups": [],
+  "id": "OYekLOTEy6lmAp0P",
+  "tags": []
+}
