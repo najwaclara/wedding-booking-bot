@@ -6,293 +6,335 @@
   <title>Laras Jiwa Wedding Organizer — Portofolio & Asisten Booking</title>
   <meta name="description" content="Laras Jiwa Wedding Organizer di Surabaya. Pendampingan pernikahan dan lamaran yang hangat, rapi, dan fokus 1 event per hari." />
 
-  <!-- Google Fonts: Playfair Display (Heading) & Plus Jakarta Sans (Body) -->
+  <!-- Google Fonts: Instrument Serif (Editorial Heading) & Plus Jakarta Sans (Body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
-  <!-- n8n Embedded Chat Widget CSS -->
-  <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <!-- Custom Stylesheet -->
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
 
-  <!-- 1. Navbar Sticky -->
-  <header class="site-header">
-    <div class="container nav-inner">
-      <a href="#" class="brand-logo" aria-label="Beranda Laras Jiwa Wedding Organizer">
-        <span class="brand-title">Laras Jiwa</span>
-        <span class="brand-subtitle">Wedding Organizer</span>
-      </a>
-
-      <nav class="nav-links" id="navMenu" aria-label="Navigasi utama">
-        <a href="#tentang">Tentang</a>
-        <a href="#paket">Paket</a>
-        <a href="#galeri">Galeri</a>
-        <a href="#testimoni">Testimoni</a>
-        <a href="#alur">Alur Booking</a>
-      </nav>
-
-      <div class="nav-actions">
-        <a href="booking.html" class="btn btn-primary btn-sm">Book Your Date</a>
-        <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Buka menu navigasi">
-          &#9776;
-        </button>
-      </div>
-    </div>
-  </header>
-
   <main>
 
-    <!-- 2. Hero Section -->
-    <section class="hero" id="beranda">
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <span class="hero-badge">Surabaya &bull; 1 Event per Hari</span>
-          <h1>Wujudkan Hari Spesial Tanpa Ribet</h1>
-          <p>
-            Kami membantu Anda dan keluarga menikmati setiap momen sakral dengan tenang dan terorganisir.
-            Cek pilihan paket maupun ketersediaan tanggal secara instan melalui asisten AI kami di pojok kanan bawah.
-          </p>
+    <!-- Editorial Arrival Scroll Section (Adapted to Laras Jiwa Wedding Organizer) -->
+    <section class="arrival-palace-scroll" aria-label="Pengalaman pembuka Laras Jiwa Wedding Organizer">
 
-          <div class="hero-cta">
-            <button type="button" class="btn btn-primary" data-open-chat>
-              Tanya Paket &amp; Jadwal
+      <!-- 1. Scroll-Scrubbed Visual Drive Hero -->
+      <div class="aps-segment">
+        <div class="aps-frame">
+
+          <!-- Video single-take ArrivalPalaceScroll (1 gedung/venue utuh, di-scrub frame per frame saat scroll) -->
+          <!-- Jika nanti Anda memiliki video gedung venue wedding sendiri, ganti URL source di bawah dengan file MP4/WebM lokal di ../assets/ -->
+          <video
+            class="aps-film"
+            poster="https://cdn.21st.dev/assets/mirror/d8/d8ed81c5636e431eb2c1417528f68ce48ee2688c45ece4b52814a6892a213060.webp"
+            preload="auto"
+            muted
+            playsinline
+            disablePictureInPicture
+            aria-label="Perjalanan kamera menyusuri pelataran depan gedung venue, melewati gerbang batu menuju area acara utama di sore hari"
+          >
+            <source src="https://cdn.21st.dev/assets/mirror/8a/8a1a09c935d9e62af10e30c8cdfab2025876d518cd21aad9aea55dfc8fa36566.mp4" type='video/mp4; codecs="avc1.640032"' media="(min-width: 1000px)" />
+            <source src="https://cdn.21st.dev/assets/mirror/34/3498d12907e4dfba681c054a5aaebc46deed0fa51e9cc58adbfd7d96e86c425d.webm" type="video/webm" media="(min-width: 1000px)" />
+            <source src="https://cdn.21st.dev/assets/mirror/b6/b6a771ced9b5a916301cafa6cef4ba34f59775ebbc70b42f268158c25a08512a.mp4" type='video/mp4; codecs="avc1.64001f"' />
+            <source src="https://cdn.21st.dev/assets/mirror/b5/b53eca8efc99193bfbd09e482a9d86aa86b44ddffd5c1be467511364b1a11d9f.webm" type="video/webm" />
+          </video>
+
+          <div class="aps-veil" aria-hidden="true"></div>
+          <div class="aps-dusk" aria-hidden="true"></div>
+
+          <!-- Top Bar di atas Hero -->
+          <nav class="aps-nav" data-aps="nav" aria-label="Navigasi pembuka">
+            <span class="aps-nav-brand">
+              <svg class="aps-nav-logo" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="9.5" cy="12" r="5.5" />
+                <circle cx="14.5" cy="12" r="5.5" />
+                <path d="M12 3.5L13.2 5.2L12 6.8L10.8 5.2Z" fill="currentColor" stroke="none" />
+              </svg>
+              <span>Laras Jiwa</span>
+            </span>
+            <span class="aps-nav-place">Surabaya, Jawa Timur</span>
+            <div class="aps-nav-actions">
+              <a href="#tentang" class="aps-nav-skip">Jelajahi</a>
+            </div>
+          </nav>
+
+          <!-- Adegan Tipografi Sinkron dengan Scroll -->
+          <div class="aps-stage">
+            <div class="aps-opening">
+              <h1 class="aps-title aps-title-opening" data-aps="title">
+                <span class="aps-rein">Laras Jiwa<br />Wedding Planner.</span>
+              </h1>
+            </div>
+
+            <div class="aps-note">
+              <p class="aps-note-text" data-aps="noteText">
+                Dari gerbang penyambutan tamu hingga seluruh prosesi di dalam venue tertata rapi.
+              </p>
+            </div>
+
+            <p class="aps-statement">
+              <span data-aps="row1">Satu acara</span>
+              <span data-aps="row2">dalam sehari,</span>
+              <span data-aps="row3">sepenuh hati.</span>
+            </p>
+
+            <div class="aps-target">
+              <div class="aps-target-word">
+                <p class="aps-kicker" data-aps="kicker2">
+                  Cek tanggal kosong via Asisten AI
+                </p>
+                <h2 class="aps-title" data-aps="title2">
+                  Wujudkan hari bahagia.
+                </h2>
+              </div>
+              <div class="aps-cta-wrap" data-aps="cta">
+                <button type="button" class="aps-cta" data-open-chat aria-label="Tanya paket dan cek jadwal kosong dengan Asisten AI">
+                  <span class="aps-ring" aria-hidden="true">
+                    <svg viewBox="0 0 132 132">
+                      <defs>
+                        <path id="aps-lane-cta" d="M 66,14 a 52,52 0 1,1 -0.1,0" fill="none" />
+                      </defs>
+                      <text>
+                        <textPath href="#aps-lane-cta" startOffset="0" textLength="326.7" lengthAdjust="spacing">
+                          TANYA PAKET &middot; CEK JADWAL AI &middot;
+                        </textPath>
+                      </text>
+                    </svg>
+                  </span>
+                  <span class="aps-arrow" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="5" y1="12" x2="19" y2="12" />
+                      <polyline points="12 5 19 12 12 19" />
+                    </svg>
+                  </span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="aps-outro" aria-hidden="true"></div>
+      </div>
+
+      <!-- Sticky Site Header untuk menavigasi seluruh section portofolio -->
+      <header class="site-header">
+        <div class="container nav-inner">
+          <a href="#" class="brand-logo" aria-label="Beranda Laras Jiwa Wedding Organizer">
+            <svg class="brand-logo-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="9.5" cy="12" r="5.5" />
+              <circle cx="14.5" cy="12" r="5.5" />
+              <path d="M12 3.5L13.2 5.2L12 6.8L10.8 5.2Z" fill="currentColor" stroke="none" />
+            </svg>
+            <span class="brand-text">
+              <span class="brand-title">Laras Jiwa</span>
+              <span class="brand-subtitle">Wedding Organizer</span>
+            </span>
+          </a>
+
+          <nav class="nav-links" id="navMenu" aria-label="Navigasi utama">
+            <a href="#tentang">Tentang</a>
+            <a href="#paket">Paket</a>
+            <a href="#testimoni">Testimoni</a>
+            <a href="#alur">Alur Booking</a>
+          </nav>
+
+          <div class="nav-actions">
+            <a href="booking.html" class="btn btn-primary btn-sm">Reservasi</a>
+            <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Buka menu navigasi">
+              &#9776;
             </button>
-            <a
-              class="btn btn-outline"
-              href="https://wa.me/6281234567890?text=Halo%20Admin%20Laras%20Jiwa%20WO,%20saya%20ingin%20tanya%20paket%20wedding."
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              WhatsApp Admin
+          </div>
+        </div>
+      </header>
+
+      <!-- 2. Profile / Tentang Kami (aps-house) -->
+      <div class="aps-house" id="tentang">
+        <div data-aps-reveal>
+          <p class="aps-label">Tentang Kami</p>
+          <h2 class="aps-house-title">
+            Dirancang agar setiap momen terasa <em class="aps-italic">selaras.</em>
+          </h2>
+          <p class="aps-house-text">
+            <strong>Laras Jiwa Wedding Organizer</strong> mendampingi pasangan dan keluarga sejak persiapan hingga hari-H dengan komunikasi yang hangat dan terstruktur. Kami hanya menangani <strong>1 Event per Hari</strong> agar fokus tim inti tercurah penuh untuk acara Anda.
+          </p>
+          <dl class="aps-facts">
+            <div>
+              <dt class="aps-fact-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                Lokasi
+              </dt>
+              <dd class="aps-fact-value">Surabaya &bull; Jawa Timur</dd>
+            </div>
+
+            <div>
+              <dt class="aps-fact-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="18" height="18" x="3" y="4" rx="2" />
+                  <path d="M16 2v4M8 2v4M3 10h18" />
+                </svg>
+                Sistem Fokus
+              </dt>
+              <dd class="aps-fact-value">1 Event per Hari</dd>
+            </div>
+
+            <div>
+              <dt class="aps-fact-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+                Cek Jadwal
+              </dt>
+              <dd class="aps-fact-value">Asisten AI 24 Jam</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+
+      <!-- 3. Layanan / Paket (aps-rooms dengan parallax foto) -->
+      <div class="aps-rooms" id="paket">
+        <div class="aps-rooms-head" data-aps-reveal>
+          <div>
+            <p class="aps-label">Layanan &amp; Paket</p>
+            <h2 class="aps-rooms-title">
+              Pendampingan hangat, dari lamaran hingga <em class="aps-italic">resepsi.</em>
+            </h2>
+          </div>
+          <div>
+            <a class="aps-full" href="booking.html">
+              Reservasi
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
             </a>
           </div>
-          <p class="hero-note">Asisten AI aktif 24 jam di pojok kanan bawah untuk cek paket &amp; tanggal kosong.</p>
         </div>
 
-        <div class="hero-visual">
-          <div class="hero-frame">
-            <!-- Placeholder gambar Unsplash; ganti src dengan gambar lokal di assets/ jika sudah tersedia (misal: ../assets/hero-wedding.jpg) -->
-            <img
-              src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=80"
-              alt="Pasangan pengantin berjalan bahagia di hari pernikahan bersama Laras Jiwa Wedding Organizer"
-            />
-          </div>
+        <ul class="aps-raster">
+          <li class="aps-room" data-aps-reveal>
+            <div class="aps-room-image">
+              <!-- Placeholder gambar Unsplash; ganti src dengan gambar lokal di ../assets/ jika tersedia -->
+              <img
+                src="https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=960&q=80"
+                alt="Koordinasi acara lamaran oleh Laras Jiwa Wedding Organizer"
+                width="960"
+                height="720"
+                loading="lazy"
+                decoding="async"
+                draggable="false"
+              />
+            </div>
+            <p class="aps-room-art">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+              </svg>
+              Lamaran &amp; Sangjit
+            </p>
+            <h3 class="aps-room-title">Engagement Package</h3>
+            <p class="aps-room-text">
+              Koordinasi acara lamaran yang intim dan tertata rapi bersama keluarga inti, mulai dari susunan acara hingga gladi bersih.
+            </p>
+            <p class="aps-room-note">Detail harga &amp; fasilitas lengkap silakan tanyakan lewat asisten chat.</p>
+            <a class="aps-room-link" href="booking.html?paket=Engagement%20Package">Pilih Paket Ini &rarr;</a>
+          </li>
+
+          <li class="aps-room" data-aps-reveal>
+            <div class="aps-room-image">
+              <!-- Placeholder gambar Unsplash; ganti src dengan gambar lokal di ../assets/ jika tersedia -->
+              <img
+                src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=960&q=80"
+                alt="Acara Intimate Wedding yang khidmat dan personal"
+                width="960"
+                height="720"
+                loading="lazy"
+                decoding="async"
+                draggable="false"
+              />
+            </div>
+            <p class="aps-room-art">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+              </svg>
+              Skala Kecil &ndash; Menengah
+            </p>
+            <h3 class="aps-room-title">Intimate Wedding</h3>
+            <p class="aps-room-text">
+              Pendampingan penuh untuk perayaan pernikahan yang akrab dan personal, menjaga suasana tetap syahdu namun tepat waktu.
+            </p>
+            <p class="aps-room-note">Detail harga &amp; fasilitas lengkap silakan tanyakan lewat asisten chat.</p>
+            <a class="aps-room-link" href="booking.html?paket=Intimate%20Wedding">Pilih Paket Ini &rarr;</a>
+          </li>
+
+          <li class="aps-room" data-aps-reveal>
+            <div class="aps-room-image">
+              <!-- Placeholder gambar Unsplash; ganti src dengan gambar lokal di ../assets/ jika tersedia -->
+              <img
+                src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=960&q=80"
+                alt="Pengelolaan resepsi pernikahan skala penuh oleh tim profesional"
+                width="960"
+                height="720"
+                loading="lazy"
+                decoding="async"
+                draggable="false"
+              />
+            </div>
+            <p class="aps-room-art">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+              Layanan Menyeluruh
+            </p>
+            <h3 class="aps-room-title">Full Wedding Organizer</h3>
+            <p class="aps-room-text">
+              Manajemen vendor, technical meeting, hingga pengawalan hari-H secara menyeluruh dari persiapan pagi hingga resepsi usai.
+            </p>
+            <p class="aps-room-note">Detail harga &amp; fasilitas lengkap silakan tanyakan lewat asisten chat.</p>
+            <a class="aps-room-link" href="booking.html?paket=Full%20Wedding%20Organizer">Pilih Paket Ini &rarr;</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Film Grain Canvas Overlay -->
+      <div class="aps-grain-track" aria-hidden="true">
+        <div class="aps-grain"></div>
+      </div>
+    </section>
+
+    <!-- 4. Testimoni (Scrolling Wall) -->
+    <section class="section-pad section-elevated" id="testimoni">
+      <div class="container">
+        <div class="section-header" data-aps-reveal>
+          <span class="aps-label">Testimoni</span>
+          <h2>Cerita dari Pasangan yang Telah Mempercayakan <em class="aps-italic">Harinya</em></h2>
+          <p>Pengalaman tulus dari para klien yang menjalani momen bahagianya bersama tim Laras Jiwa.</p>
+        </div>
+
+        <div class="st-wall" data-aps-reveal>
+          <div class="st-fade st-fade-top" aria-hidden="true"></div>
+          <div class="st-fade st-fade-bottom" aria-hidden="true"></div>
+          <div class="st-grid" id="stWallGrid" aria-label="Ulasan klien Laras Jiwa Wedding Organizer"></div>
         </div>
       </div>
     </section>
 
-    <!-- 3. Profile / Tentang Kami -->
-    <section class="section-pad section-tinted" id="tentang">
+    <!-- 5. Alur Booking -->
+    <section class="section-pad" id="alur">
       <div class="container">
-        <div class="about-intro">
-          <span class="section-eyebrow">Tentang Kami</span>
-          <h2>Pendampingan Hangat untuk Momen Sekali Seumur Hidup</h2>
-          <p>
-            <strong>Laras Jiwa Wedding Organizer</strong> hadir untuk memastikan seluruh persiapan hingga hari-H berjalan selaras,
-            rapi, dan bebas drama. Dengan pendekatan personal, kami menjaga komunikasi antara pengantin, keluarga,
-            dan seluruh vendor tetap hangat serta terkoordinasi.
-          </p>
+        <div class="section-header" data-aps-reveal>
+          <span class="aps-label">Alur Booking</span>
+          <h2>Tiga Langkah Praktis Mengunci <em class="aps-italic">Tanggal Anda</em></h2>
+          <p>Cek tanggal kosong terlebih dahulu di Asisten AI, lalu lanjutkan ke halaman Reservasi.</p>
         </div>
 
         <div class="grid-3">
-          <article class="card">
-            <div class="feature-icon">01</div>
-            <h3>Fokus 1 Event per Hari</h3>
-            <p>
-              Kami hanya menerima satu acara di setiap tanggal agar seluruh tim inti dapat memberikan perhatian penuh tanpa terbagi ke lokasi lain.
-            </p>
-          </article>
-
-          <article class="card">
-            <div class="feature-icon">02</div>
-            <h3>Rundown &amp; Vendor Terstruktur</h3>
-            <p>
-              Penyusunan jadwal acara, technical meeting, hingga koordinasi seluruh vendor dikelola secara detail jauh sebelum hari pelaksanaan.
-            </p>
-          </article>
-
-          <article class="card">
-            <div class="feature-icon">03</div>
-            <h3>Respon Cepat &amp; Transparan</h3>
-            <p>
-              Konsultasi awal dan pengecekan tanggal kosong kini lebih mudah lewat asisten AI yang terhubung langsung dengan jadwal kami.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. Layanan / Paket -->
-    <section class="section-pad" id="paket">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">Layanan &amp; Paket</span>
-          <h2>Pilihan Pendampingan Sesuai Kebutuhan Acara</h2>
-          <p>Setiap rangkaian acara dirancang fleksibel mengikuti konsep dan skala perayaan yang Anda impikan.</p>
-        </div>
-
-        <div class="grid-3">
-          <article class="card package-card">
-            <div>
-              <span class="package-tag">Lamaran</span>
-              <h3>Engagement Package</h3>
-              <p class="package-desc">
-                Koordinasi acara lamaran atau sangjit yang hangat dan tertata rapi bersama keluarga inti, mulai dari susunan acara hingga gladi bersih.
-              </p>
-            </div>
-            <p class="package-cta-note">
-              Detail harga &amp; fasilitas lengkap silakan tanyakan lewat asisten chat.
-            </p>
-          </article>
-
-          <article class="card package-card">
-            <div>
-              <span class="package-tag">Skala Kecil &ndash; Menengah</span>
-              <h3>Intimate Wedding</h3>
-              <p class="package-desc">
-                Pendampingan penuh untuk perayaan pernikahan yang akrab dan personal, memastikan suasana tetap syahdu namun alur acara berjalan tepat waktu.
-              </p>
-            </div>
-            <p class="package-cta-note">
-              Detail harga &amp; fasilitas lengkap silakan tanyakan lewat asisten chat.
-            </p>
-          </article>
-
-          <article class="card package-card">
-            <div>
-              <span class="package-tag">Layanan Menyeluruh</span>
-              <h3>Full Wedding Organizer</h3>
-              <p class="package-desc">
-                Pengelolaan menyeluruh sejak masa persiapan, kurasi vendor, technical meeting, hingga pengawalan hari-H secara penuh dari pagi hingga selesai.
-              </p>
-            </div>
-            <p class="package-cta-note">
-              Detail harga &amp; fasilitas lengkap silakan tanyakan lewat asisten chat.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. Galeri Acara -->
-    <section class="section-pad section-tinted" id="galeri">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">Galeri Acara</span>
-          <h2>Potret Kebahagiaan Klien Kami</h2>
-          <p>Sekilas dokumentasi momen lamaran hingga resepsi yang telah kami kawal bersama para pasangan.</p>
-        </div>
-
-        <div class="gallery-grid">
-          <figure class="gallery-item">
-            <div class="gallery-thumb">
-              <!-- Placeholder gambar Unsplash; ganti src dengan gambar lokal di assets/ jika sudah tersedia (misal: ../assets/galeri-engagement.jpg) -->
-              <img
-                src="https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=800&q=80"
-                alt="Dokumentasi acara Engagement Dinda dan Raka"
-                loading="lazy"
-              />
-            </div>
-            <figcaption class="gallery-caption">Engagement &mdash; Dinda &amp; Raka</figcaption>
-          </figure>
-
-          <figure class="gallery-item">
-            <div class="gallery-thumb">
-              <!-- Placeholder gambar Unsplash; ganti src dengan gambar lokal di assets/ jika sudah tersedia (misal: ../assets/galeri-intimate.jpg) -->
-              <img
-                src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=800&q=80"
-                alt="Dokumentasi acara Intimate Wedding Nadia dan Fajar"
-                loading="lazy"
-              />
-            </div>
-            <figcaption class="gallery-caption">Intimate Wedding &mdash; Nadia &amp; Fajar</figcaption>
-          </figure>
-
-          <figure class="gallery-item">
-            <div class="gallery-thumb">
-              <!-- Placeholder gambar Unsplash; ganti src dengan gambar lokal di assets/ jika sudah tersedia (misal: ../assets/galeri-resepsi.jpg) -->
-              <img
-                src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80"
-                alt="Dokumentasi acara Full Wedding Tari dan Bima"
-                loading="lazy"
-              />
-            </div>
-            <figcaption class="gallery-caption">Full Wedding &mdash; Tari &amp; Bima</figcaption>
-          </figure>
-
-          <figure class="gallery-item">
-            <div class="gallery-thumb">
-              <!-- Placeholder gambar Unsplash; ganti src dengan gambar lokal di assets/ jika sudah tersedia (misal: ../assets/galeri-outdoor.jpg) -->
-              <img
-                src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=800&q=80"
-                alt="Dokumentasi acara Garden Reception Sinta dan Arya"
-                loading="lazy"
-              />
-            </div>
-            <figcaption class="gallery-caption">Garden Reception &mdash; Sinta &amp; Arya</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. Testimoni -->
-    <section class="section-pad" id="testimoni">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">Testimoni</span>
-          <h2>Cerita dari Pasangan yang Telah Mempercayakan Harinya</h2>
-          <p>Pengalaman tulus dari para klien yang menjalani hari bahagianya bersama tim Laras Jiwa.</p>
-        </div>
-
-        <div class="grid-3">
-          <article class="card testimonial-card">
-            <p class="testimonial-quote">
-              &ldquo;Timnya tenang banget dan cekatan. Orang tua kami merasa sangat terbantu dari pagi sampai resepsi selesai tanpa perlu khawatir hal teknis.&rdquo;
-            </p>
-            <div class="testimonial-author">
-              <div class="testimonial-name">Nadia &amp; Fajar</div>
-              <div class="testimonial-event">Intimate Wedding &bull; Surabaya</div>
-            </div>
-          </article>
-
-          <article class="card testimonial-card">
-            <p class="testimonial-quote">
-              &ldquo;Awalnya cuma iseng tanya paket lewat chat asistennya, ternyata langsung ketahuan tanggal kami masih kosong. Koordinasi sampai hari-H super rapi.&rdquo;
-            </p>
-            <div class="testimonial-author">
-              <div class="testimonial-name">Dinda &amp; Raka</div>
-              <div class="testimonial-event">Engagement Package &bull; Surabaya</div>
-            </div>
-          </article>
-
-          <article class="card testimonial-card">
-            <p class="testimonial-quote">
-              &ldquo;Karena mereka cuma pegang satu acara per hari, kami benar-benar merasa ditemani penuh. Semua vendor jalan sesuai rundown.&rdquo;
-            </p>
-            <div class="testimonial-author">
-              <div class="testimonial-name">Tari &amp; Bima</div>
-              <div class="testimonial-event">Full Wedding Organizer &bull; Sidoarjo</div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7. Alur Booking -->
-    <section class="section-pad section-tinted" id="alur">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">Alur Booking</span>
-          <h2>Tiga Langkah Praktis Mengunci Tanggal Anda</h2>
-          <p>Proses cepat dan jelas dari tanya paket hingga konfirmasi booking resmi.</p>
-        </div>
-
-        <div class="grid-3">
-          <article class="card">
+          <article class="card" data-aps-reveal>
             <div class="step-number">01</div>
             <h3>1. Cek Paket &amp; Jadwal Kosong di AI Assistant</h3>
             <p>
@@ -300,15 +342,15 @@
             </p>
           </article>
 
-          <article class="card">
+          <article class="card" data-aps-reveal>
             <div class="step-number">02</div>
-            <h3>2. Isi Form Book Your Date</h3>
+            <h3>2. Isi Form Reservasi</h3>
             <p>
-              Setelah tanggal dipastikan tersedia oleh Asisten AI, buka halaman <a href="booking.html" class="inline-link">Book Your Date</a> dan lengkapi data rencana acara Anda.
+              Setelah tanggal dipastikan tersedia oleh Asisten AI, buka halaman <a href="booking.html" class="inline-link">Reservasi</a> dan lengkapi data rencana acara Anda.
             </p>
           </article>
 
-          <article class="card">
+          <article class="card" data-aps-reveal>
             <div class="step-number">03</div>
             <h3>3. Konfirmasi &amp; DP via WhatsApp Admin</h3>
             <p>
@@ -319,21 +361,21 @@
       </div>
     </section>
 
-    <!-- 8. CTA Penutup -->
-    <section class="section-pad" id="kontak">
+    <!-- 6. CTA Penutup -->
+    <section class="section-pad section-elevated" id="kontak">
       <div class="container">
-        <div class="cta-box">
-          <span class="section-eyebrow">Siap Memulai Persiapan?</span>
-          <h2>Cek Jadwal Dulu, Lalu Kunci Tanggal Anda</h2>
+        <div class="cta-box" data-aps-reveal>
+          <span class="aps-label">Siap Memulai Persiapan?</span>
+          <h2>Cek Jadwal Dulu, Lalu Kunci <em class="aps-italic">Tanggal Anda</em></h2>
           <p>
-            Karena kami hanya melayani satu event setiap harinya, pastikan tanggal acara Anda masih tersedia di Asisten AI sebelum melanjutkan ke Book Your Date.
+            Karena kami hanya melayani satu event setiap harinya, pastikan tanggal acara Anda masih tersedia di Asisten AI sebelum melanjutkan ke halaman Reservasi.
           </p>
           <div class="cta-actions">
             <button type="button" class="btn btn-outline" data-open-chat>
               1. Cek Jadwal di Asisten AI
             </button>
             <a href="booking.html" class="btn btn-primary">
-              2. Book Your Date
+              2. Reservasi Sekarang
             </a>
             <a
               class="btn btn-outline"
@@ -352,18 +394,88 @@
 
   <!-- Footer -->
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <span class="footer-brand">Laras Jiwa Wedding Organizer</span>
-        <span> &mdash; Surabaya, Jawa Timur</span>
+    <div class="container ft-container">
+      <div class="ft-grid">
+        <div class="ft-col">
+          <h3 class="ft-heading">Kontak Kami</h3>
+          <address class="ft-contact">
+            <p>Jl. Darmo Permai Selatan No. 28</p>
+            <p>Surabaya, Jawa Timur 60226</p>
+            <p>
+              WhatsApp:
+              <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer">+62 812-3456-7890</a>
+            </p>
+            <p>
+              Email:
+              <a href="mailto:halo@larasjiwa.id">halo@larasjiwa.id</a>
+            </p>
+          </address>
+        </div>
+
+        <div class="ft-col">
+          <h3 class="ft-heading">Ikuti Kami</h3>
+          <div class="ft-socials">
+            <div class="ft-social-item">
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="ft-social-btn" aria-label="Instagram Laras Jiwa">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                </svg>
+              </a>
+              <span class="ft-tooltip" role="tooltip">Instagram</span>
+            </div>
+
+            <div class="ft-social-item">
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="ft-social-btn" aria-label="Facebook Laras Jiwa">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                </svg>
+              </a>
+              <span class="ft-tooltip" role="tooltip">Facebook</span>
+            </div>
+
+            <div class="ft-social-item">
+              <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" class="ft-social-btn" aria-label="WhatsApp Laras Jiwa">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+              </a>
+              <span class="ft-tooltip" role="tooltip">WhatsApp Admin</span>
+            </div>
+          </div>
+
+          <div class="ft-theme-switch">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <label class="ft-switch" for="footerDarkMode">
+              <input type="checkbox" id="footerDarkMode" checked aria-label="Ubah tema gelap atau terang" />
+              <span class="ft-switch-track"></span>
+            </label>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+          </div>
+        </div>
       </div>
-      <div>
-        Portfolio Project &mdash; Powered by n8n &amp; Gemini AI
+
+      <div class="ft-bottom">
+        <p>&copy; 2026 Laras Jiwa Wedding Organizer. All rights reserved.</p>
+        <nav class="ft-legal-nav" aria-label="Tautan informasi">
+          <a href="#tentang">Tentang</a>
+          <a href="#paket">Paket</a>
+          <a href="booking.html">Reservasi</a>
+        </nav>
       </div>
     </div>
   </footer>
 
-  <!-- Interaksi ringan: Menu mobile & tombol trigger chat widget -->
+  <!-- Interaksi: Scroll-drive hero, scrolling testimoni, footer, & menu mobile -->
+  <script src="js/arrival-wedding-scroll.js"></script>
+  <script src="js/scrolling-testimonials.js"></script>
+  <script src="js/footer-section.js"></script>
   <script>
     (function () {
       const navToggle = document.getElementById('navToggle');
@@ -381,49 +493,30 @@
             navToggle.setAttribute('aria-expanded', 'false');
           });
         });
-      }
 
-      document.querySelectorAll('[data-open-chat]').forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          const chatToggle = document.querySelector('#n8n-chat .chat-window-toggle, .n8n-chat .chat-window-toggle, .chat-window-toggle');
-          const chatWindow = document.querySelector('#n8n-chat .chat-window, .n8n-chat .chat-window, .chat-window');
-          const isVisible = chatWindow && window.getComputedStyle(chatWindow).display !== 'none';
-
-          if (chatToggle && !isVisible) {
-            chatToggle.click();
-            return;
-          }
-
-          const chatInput = document.querySelector('#n8n-chat textarea, .chat-input textarea');
-          if (chatInput) {
-            chatInput.focus();
-          } else if (chatToggle) {
-            chatToggle.click();
+        document.addEventListener('click', function (event) {
+          if (
+            navMenu.classList.contains('is-open') &&
+            !navMenu.contains(event.target) &&
+            !navToggle.contains(event.target)
+          ) {
+            navMenu.classList.remove('is-open');
+            navToggle.setAttribute('aria-expanded', 'false');
           }
         });
-      });
+
+        document.addEventListener('keydown', function (event) {
+          if (event.key === 'Escape' && navMenu.classList.contains('is-open')) {
+            navMenu.classList.remove('is-open');
+            navToggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
     })();
   </script>
 
-  <!-- n8n Embedded Chat Widget -->
-  <script type="module">
-    import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
-
-    createChat({
-      webhookUrl: 'http://localhost:5678/webhook/1a930ef7-36bc-4c16-881b-167ad23ffe1d/chat',
-      initialMessages: [
-        'Halo Kak! Selamat datang di Laras Jiwa Wedding Organizer.',
-        'Ada yang bisa dibantu soal paket wedding atau cek ketersediaan tanggal?'
-      ],
-      i18n: {
-        en: {
-          title: 'Laras Jiwa Wedding Organizer Assistant',
-          subtitle: 'Tanya paket & cek tanggal kosong',
-          inputPlaceholder: 'Ketik pesan kamu...',
-        }
-      }
-    });
-  </script>
+  <!-- Chat Composer Widget (Input Teks Saja -> n8n AI Agent) -->
+  <script src="js/chat-widget.js"></script>
 
 </body>
 </html>

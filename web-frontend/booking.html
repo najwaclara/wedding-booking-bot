@@ -3,16 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Book Your Date — Laras Jiwa Wedding Organizer</title>
+  <title>Reservasi — Laras Jiwa Wedding Organizer</title>
   <meta name="description" content="Form pendaftaran dan konfirmasi jadwal booking Laras Jiwa Wedding Organizer melalui WhatsApp Admin." />
 
-  <!-- Google Fonts: Playfair Display (Heading) & Plus Jakarta Sans (Body) -->
+  <!-- Google Fonts: Instrument Serif (Editorial Heading) & Plus Jakarta Sans (Body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
-  <!-- n8n Embedded Chat Widget CSS -->
-  <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <!-- Custom Stylesheet -->
   <link rel="stylesheet" href="css/style.css" />
@@ -23,20 +20,26 @@
   <header class="site-header">
     <div class="container nav-inner">
       <a href="index.html" class="brand-logo" aria-label="Beranda Laras Jiwa Wedding Organizer">
-        <span class="brand-title">Laras Jiwa</span>
-        <span class="brand-subtitle">Wedding Organizer</span>
+        <svg class="brand-logo-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="9.5" cy="12" r="5.5" />
+          <circle cx="14.5" cy="12" r="5.5" />
+          <path d="M12 3.5L13.2 5.2L12 6.8L10.8 5.2Z" fill="currentColor" stroke="none" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-title">Laras Jiwa</span>
+          <span class="brand-subtitle">Wedding Organizer</span>
+        </span>
       </a>
 
       <nav class="nav-links" id="navMenu" aria-label="Navigasi utama">
         <a href="index.html#tentang">Tentang</a>
         <a href="index.html#paket">Paket</a>
-        <a href="index.html#galeri">Galeri</a>
         <a href="index.html#testimoni">Testimoni</a>
         <a href="index.html#alur">Alur Booking</a>
       </nav>
 
       <div class="nav-actions">
-        <a href="booking.html" class="btn btn-primary btn-sm" aria-current="page">Book Your Date</a>
+        <a href="booking.html" class="btn btn-primary btn-sm" aria-current="page">Reservasi</a>
         <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Buka menu navigasi">
           &#9776;
         </button>
@@ -49,7 +52,7 @@
       <div class="container">
         <div class="booking-page-header">
           <a href="index.html" class="back-link">&larr; Kembali ke Beranda</a>
-          <span class="section-eyebrow">Book Your Date</span>
+          <span class="aps-label">Reservasi</span>
           <h1>Ajukan Booking &amp; Konfirmasi Jadwal</h1>
           <p>
             Pastikan Anda sudah mengecek tanggal kosong melalui Asisten AI di pojok kanan bawah terlebih dahulu. Setelah tanggal tersedia, lengkapi form di bawah ini untuk dikirim langsung ke WhatsApp Admin.
@@ -154,18 +157,86 @@
 
   <!-- Footer -->
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <span class="footer-brand">Laras Jiwa Wedding Organizer</span>
-        <span> &mdash; Surabaya, Jawa Timur</span>
+    <div class="container ft-container">
+      <div class="ft-grid">
+        <div class="ft-col">
+          <h3 class="ft-heading">Kontak Kami</h3>
+          <address class="ft-contact">
+            <p>Jl. Darmo Permai Selatan No. 28</p>
+            <p>Surabaya, Jawa Timur 60226</p>
+            <p>
+              WhatsApp:
+              <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer">+62 812-3456-7890</a>
+            </p>
+            <p>
+              Email:
+              <a href="mailto:halo@larasjiwa.id">halo@larasjiwa.id</a>
+            </p>
+          </address>
+        </div>
+
+        <div class="ft-col">
+          <h3 class="ft-heading">Ikuti Kami</h3>
+          <div class="ft-socials">
+            <div class="ft-social-item">
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="ft-social-btn" aria-label="Instagram Laras Jiwa">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                </svg>
+              </a>
+              <span class="ft-tooltip" role="tooltip">Instagram</span>
+            </div>
+
+            <div class="ft-social-item">
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="ft-social-btn" aria-label="Facebook Laras Jiwa">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                </svg>
+              </a>
+              <span class="ft-tooltip" role="tooltip">Facebook</span>
+            </div>
+
+            <div class="ft-social-item">
+              <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" class="ft-social-btn" aria-label="WhatsApp Laras Jiwa">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+              </a>
+              <span class="ft-tooltip" role="tooltip">WhatsApp Admin</span>
+            </div>
+          </div>
+
+          <div class="ft-theme-switch">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <label class="ft-switch" for="footerDarkMode">
+              <input type="checkbox" id="footerDarkMode" checked aria-label="Ubah tema gelap atau terang" />
+              <span class="ft-switch-track"></span>
+            </label>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+          </div>
+        </div>
       </div>
-      <div>
-        Portfolio Project &mdash; Powered by n8n &amp; Gemini AI
+
+      <div class="ft-bottom">
+        <p>&copy; 2026 Laras Jiwa Wedding Organizer. All rights reserved.</p>
+        <nav class="ft-legal-nav" aria-label="Tautan informasi">
+          <a href="index.html#tentang">Tentang</a>
+          <a href="index.html#paket">Paket</a>
+          <a href="booking.html">Reservasi</a>
+        </nav>
       </div>
     </div>
   </footer>
 
-  <!-- Script: Menu mobile, preset query param, submit form ke WhatsApp, & trigger chat -->
+  <!-- Script: Footer, menu mobile, preset query param, submit form ke WhatsApp -->
+  <script src="js/footer-section.js"></script>
   <script>
     (function () {
       const navToggle = document.getElementById('navToggle');
@@ -182,6 +253,24 @@
             navMenu.classList.remove('is-open');
             navToggle.setAttribute('aria-expanded', 'false');
           });
+        });
+
+        document.addEventListener('click', function (event) {
+          if (
+            navMenu.classList.contains('is-open') &&
+            !navMenu.contains(event.target) &&
+            !navToggle.contains(event.target)
+          ) {
+            navMenu.classList.remove('is-open');
+            navToggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+
+        document.addEventListener('keydown', function (event) {
+          if (event.key === 'Escape' && navMenu.classList.contains('is-open')) {
+            navMenu.classList.remove('is-open');
+            navToggle.setAttribute('aria-expanded', 'false');
+          }
         });
       }
 
@@ -271,48 +360,11 @@
           window.open(waUrl, '_blank', 'noopener,noreferrer');
         });
       }
-
-      document.querySelectorAll('[data-open-chat]').forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          const chatToggle = document.querySelector('#n8n-chat .chat-window-toggle, .n8n-chat .chat-window-toggle, .chat-window-toggle');
-          const chatWindow = document.querySelector('#n8n-chat .chat-window, .n8n-chat .chat-window, .chat-window');
-          const isVisible = chatWindow && window.getComputedStyle(chatWindow).display !== 'none';
-
-          if (chatToggle && !isVisible) {
-            chatToggle.click();
-            return;
-          }
-
-          const chatInput = document.querySelector('#n8n-chat textarea, .chat-input textarea');
-          if (chatInput) {
-            chatInput.focus();
-          } else if (chatToggle) {
-            chatToggle.click();
-          }
-        });
-      });
     })();
   </script>
 
-  <!-- n8n Embedded Chat Widget -->
-  <script type="module">
-    import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
-
-    createChat({
-      webhookUrl: 'http://localhost:5678/webhook/1a930ef7-36bc-4c16-881b-167ad23ffe1d/chat',
-      initialMessages: [
-        'Halo Kak! Selamat datang di Laras Jiwa Wedding Organizer.',
-        'Ada yang bisa dibantu soal paket wedding atau cek ketersediaan tanggal?'
-      ],
-      i18n: {
-        en: {
-          title: 'Laras Jiwa Wedding Organizer Assistant',
-          subtitle: 'Tanya paket & cek tanggal kosong',
-          inputPlaceholder: 'Ketik pesan kamu...',
-        }
-      }
-    });
-  </script>
+  <!-- Chat Composer Widget (Input Teks Saja -> n8n AI Agent) -->
+  <script src="js/chat-widget.js"></script>
 
 </body>
 </html>
