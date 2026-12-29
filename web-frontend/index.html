@@ -15,7 +15,7 @@
   <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
 
   <!-- Custom Stylesheet -->
-  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
 
@@ -36,7 +36,7 @@
       </nav>
 
       <div class="nav-actions">
-        <a href="#alur" class="btn btn-primary btn-sm">Cek Jadwal</a>
+        <a href="booking.html" class="btn btn-primary btn-sm">Book Your Date</a>
         <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Buka menu navigasi">
           &#9776;
         </button>
@@ -75,7 +75,7 @@
 
         <div class="hero-visual">
           <div class="hero-frame">
-            <!-- Placeholder gambar Unsplash; ganti src dengan gambar lokal di assets/images/ jika sudah tersedia (misal: assets/images/hero-wedding.jpg) -->
+            <!-- Placeholder gambar Unsplash; ganti src dengan gambar lokal di assets/ jika sudah tersedia (misal: ../assets/hero-wedding.jpg) -->
             <img
               src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=80"
               alt="Pasangan pengantin berjalan bahagia di hari pernikahan bersama Laras Jiwa Wedding Organizer"
@@ -190,7 +190,7 @@
         <div class="gallery-grid">
           <figure class="gallery-item">
             <div class="gallery-thumb">
-              <!-- Placeholder gambar Unsplash; ganti src dengan gambar lokal di assets/images/ jika sudah tersedia (misal: assets/images/galeri-engagement.jpg) -->
+              <!-- Placeholder gambar Unsplash; ganti src dengan gambar lokal di assets/ jika sudah tersedia (misal: ../assets/galeri-engagement.jpg) -->
               <img
                 src="https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=800&q=80"
                 alt="Dokumentasi acara Engagement Dinda dan Raka"
@@ -202,7 +202,7 @@
 
           <figure class="gallery-item">
             <div class="gallery-thumb">
-              <!-- Placeholder gambar Unsplash; ganti src dengan gambar lokal di assets/images/ jika sudah tersedia (misal: assets/images/galeri-intimate.jpg) -->
+              <!-- Placeholder gambar Unsplash; ganti src dengan gambar lokal di assets/ jika sudah tersedia (misal: ../assets/galeri-intimate.jpg) -->
               <img
                 src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=800&q=80"
                 alt="Dokumentasi acara Intimate Wedding Nadia dan Fajar"
@@ -214,7 +214,7 @@
 
           <figure class="gallery-item">
             <div class="gallery-thumb">
-              <!-- Placeholder gambar Unsplash; ganti src dengan gambar lokal di assets/images/ jika sudah tersedia (misal: assets/images/galeri-resepsi.jpg) -->
+              <!-- Placeholder gambar Unsplash; ganti src dengan gambar lokal di assets/ jika sudah tersedia (misal: ../assets/galeri-resepsi.jpg) -->
               <img
                 src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80"
                 alt="Dokumentasi acara Full Wedding Tari dan Bima"
@@ -226,7 +226,7 @@
 
           <figure class="gallery-item">
             <div class="gallery-thumb">
-              <!-- Placeholder gambar Unsplash; ganti src dengan gambar lokal di assets/images/ jika sudah tersedia (misal: assets/images/galeri-outdoor.jpg) -->
+              <!-- Placeholder gambar Unsplash; ganti src dengan gambar lokal di assets/ jika sudah tersedia (misal: ../assets/galeri-outdoor.jpg) -->
               <img
                 src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=800&q=80"
                 alt="Dokumentasi acara Garden Reception Sinta dan Arya"
@@ -294,25 +294,25 @@
         <div class="grid-3">
           <article class="card">
             <div class="step-number">01</div>
-            <h3>1. Tanya Paket via AI Assistant</h3>
+            <h3>1. Cek Paket &amp; Jadwal Kosong di AI Assistant</h3>
             <p>
-              Klik tombol chat di pojok kanan bawah untuk menanyakan rincian fasilitas, estimasi biaya, atau rekomendasi paket sesuai kebutuhan acara Anda.
+              Klik ikon chat di pojok kanan bawah untuk menanyakan detail paket serta memastikan tanggal incaran Anda masih kosong (sistem 1 event per hari).
             </p>
           </article>
 
           <article class="card">
             <div class="step-number">02</div>
-            <h3>2. Cek Tanggal Kosong Otomatis</h3>
+            <h3>2. Isi Form Book Your Date</h3>
             <p>
-              Sebutkan rencana tanggal acara Anda di kolom chat. Asisten AI akan langsung mengecek kalender ketersediaan dengan sistem 1 event per hari.
+              Setelah tanggal dipastikan tersedia oleh Asisten AI, buka halaman <a href="booking.html" class="inline-link">Book Your Date</a> dan lengkapi data rencana acara Anda.
             </p>
           </article>
 
           <article class="card">
             <div class="step-number">03</div>
-            <h3>3. Konfirmasi &amp; Pembayaran DP via WhatsApp Admin</h3>
+            <h3>3. Konfirmasi &amp; DP via WhatsApp Admin</h3>
             <p>
-              Jika tanggal masih tersedia dan paket sesuai, lanjutkan konfirmasi jadwal serta administrasi DP langsung bersama WhatsApp Admin kami.
+              Data form otomatis diteruskan ke WhatsApp Admin kami untuk konfirmasi final jadwal serta proses administrasi pembayaran DP.
             </p>
           </article>
         </div>
@@ -324,14 +324,17 @@
       <div class="container">
         <div class="cta-box">
           <span class="section-eyebrow">Siap Memulai Persiapan?</span>
-          <h2>Amankan Tanggal Incaran Anda Sekarang</h2>
+          <h2>Cek Jadwal Dulu, Lalu Kunci Tanggal Anda</h2>
           <p>
-            Karena kami hanya melayani satu event setiap harinya, pastikan tanggal pernikahan atau lamaran Anda masih tersedia sebelum terisi pasangan lain.
+            Karena kami hanya melayani satu event setiap harinya, pastikan tanggal acara Anda masih tersedia di Asisten AI sebelum melanjutkan ke Book Your Date.
           </p>
           <div class="cta-actions">
-            <button type="button" class="btn btn-primary" data-open-chat>
-              Cek Tanggal via Asisten AI
+            <button type="button" class="btn btn-outline" data-open-chat>
+              1. Cek Jadwal di Asisten AI
             </button>
+            <a href="booking.html" class="btn btn-primary">
+              2. Book Your Date
+            </a>
             <a
               class="btn btn-outline"
               href="https://wa.me/6281234567890?text=Halo%20Admin%20Laras%20Jiwa%20WO,%20saya%20ingin%20konfirmasi%20jadwal%20dan%20booking%20paket."

@@ -1,0 +1,3 @@
+# Folder ini khusus untuk menyimpan gambar lokal dokumentasi acara.
+# Dari file HTML di dalam folder web-frontend/, ganti URL gambar Unsplash dengan path relatif:
+# ../assets/engagement-dinda-raka.jpg

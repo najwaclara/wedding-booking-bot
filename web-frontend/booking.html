@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Your Date — Laras Jiwa Wedding Organizer</title>
+  <meta name="description" content="Form pendaftaran dan konfirmasi jadwal booking Laras Jiwa Wedding Organizer melalui WhatsApp Admin." />
+
+  <!-- Google Fonts: Playfair Display (Heading) & Plus Jakarta Sans (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- n8n Embedded Chat Widget CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Navbar Sticky -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo" aria-label="Beranda Laras Jiwa Wedding Organizer">
+        <span class="brand-title">Laras Jiwa</span>
+        <span class="brand-subtitle">Wedding Organizer</span>
+      </a>
+
+      <nav class="nav-links" id="navMenu" aria-label="Navigasi utama">
+        <a href="index.html#tentang">Tentang</a>
+        <a href="index.html#paket">Paket</a>
+        <a href="index.html#galeri">Galeri</a>
+        <a href="index.html#testimoni">Testimoni</a>
+        <a href="index.html#alur">Alur Booking</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="booking.html" class="btn btn-primary btn-sm" aria-current="page">Book Your Date</a>
+        <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Buka menu navigasi">
+          &#9776;
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="booking-page">
+      <div class="container">
+        <div class="booking-page-header">
+          <a href="index.html" class="back-link">&larr; Kembali ke Beranda</a>
+          <span class="section-eyebrow">Book Your Date</span>
+          <h1>Ajukan Booking &amp; Konfirmasi Jadwal</h1>
+          <p>
+            Pastikan Anda sudah mengecek tanggal kosong melalui Asisten AI di pojok kanan bawah terlebih dahulu. Setelah tanggal tersedia, lengkapi form di bawah ini untuk dikirim langsung ke WhatsApp Admin.
+          </p>
+        </div>
+
+        <div class="booking-card">
+          <form class="booking-form" id="bookingForm">
+            <div class="form-group">
+              <label for="clientName">Nama Lengkap / Pasangan <span class="form-required">*</span></label>
+              <input
+                type="text"
+                id="clientName"
+                name="clientName"
+                class="form-control"
+                placeholder="Contoh: Dinda &amp; Raka"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="clientWhatsapp">Nomor WhatsApp Aktif <span class="form-required">*</span></label>
+              <input
+                type="tel"
+                id="clientWhatsapp"
+                name="clientWhatsapp"
+                class="form-control"
+                placeholder="Contoh: 081234567890"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="bookingPackage">Pilihan Paket <span class="form-required">*</span></label>
+              <select id="bookingPackage" name="bookingPackage" class="form-control" required>
+                <option value="" disabled selected>Pilih paket layanan...</option>
+                <option value="Engagement Package">Engagement Package</option>
+                <option value="Intimate Wedding">Intimate Wedding</option>
+                <option value="Full Wedding Organizer">Full Wedding Organizer</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="eventDate">Rencana Tanggal Acara <span class="form-required">*</span></label>
+              <input
+                type="date"
+                id="eventDate"
+                name="eventDate"
+                class="form-control"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="eventLocation">Lokasi / Kota Venue <span class="form-required">*</span></label>
+              <input
+                type="text"
+                id="eventLocation"
+                name="eventLocation"
+                class="form-control"
+                placeholder="Contoh: Surabaya / Hotel Majapahit"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="guestCount">Perkiraan Jumlah Tamu</label>
+              <select id="guestCount" name="guestCount" class="form-control">
+                <option value="Belum ditentukan">Pilih estimasi tamu (opsional)</option>
+                <option value="Kurang dari 100 tamu">&lt; 100 tamu (Intimate)</option>
+                <option value="100 - 300 tamu">100 &ndash; 300 tamu</option>
+                <option value="300 - 500 tamu">300 &ndash; 500 tamu</option>
+                <option value="Lebih dari 500 tamu">&gt; 500 tamu</option>
+              </select>
+            </div>
+
+            <div class="form-group form-group-full">
+              <label for="eventNotes">Catatan Tambahan</label>
+              <textarea
+                id="eventNotes"
+                name="eventNotes"
+                class="form-control"
+                placeholder="Tuliskan konsep acara, sesi akad/resepsi, atau pertanyaan tambahan untuk Admin..."
+              ></textarea>
+            </div>
+
+            <div class="booking-form-footer">
+              <p class="booking-helper">
+                Belum cek tanggal kosong? <button type="button" data-open-chat>Tanya Asisten AI dulu</button>
+              </p>
+              <button type="submit" class="btn btn-primary">
+                Kirim Konfirmasi ke WhatsApp
+              </button>
+            </div>
+
+            <div class="booking-feedback" id="bookingFeedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="footer-brand">Laras Jiwa Wedding Organizer</span>
+        <span> &mdash; Surabaya, Jawa Timur</span>
+      </div>
+      <div>
+        Portfolio Project &mdash; Powered by n8n &amp; Gemini AI
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script: Menu mobile, preset query param, submit form ke WhatsApp, & trigger chat -->
+  <script>
+    (function () {
+      const navToggle = document.getElementById('navToggle');
+      const navMenu = document.getElementById('navMenu');
+
+      if (navToggle && navMenu) {
+        navToggle.addEventListener('click', function () {
+          const isOpen = navMenu.classList.toggle('is-open');
+          navToggle.setAttribute('aria-expanded', String(isOpen));
+        });
+
+        navMenu.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            navMenu.classList.remove('is-open');
+            navToggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // Set tanggal minimal hari ini pada input tanggal booking
+      const eventDateInput = document.getElementById('eventDate');
+      if (eventDateInput) {
+        const today = new Date();
+        const yyyy = today.getFullYear();
+        const mm = String(today.getMonth() + 1).padStart(2, '0');
+        const dd = String(today.getDate()).padStart(2, '0');
+        eventDateInput.min = `${yyyy}-${mm}-${dd}`;
+      }
+
+      // Pre-select paket jika dibuka lewat query ?paket=...
+      const packageSelect = document.getElementById('bookingPackage');
+      const urlParams = new URLSearchParams(window.location.search);
+      const requestedPackage = urlParams.get('paket');
+      if (packageSelect && requestedPackage) {
+        const matchedOption = Array.from(packageSelect.options).find(function (option) {
+          return option.value.toLowerCase() === requestedPackage.toLowerCase();
+        });
+        if (matchedOption) {
+          packageSelect.value = matchedOption.value;
+        }
+      }
+
+      // Form Booking -> Kirim format konfirmasi ke WhatsApp Admin
+      const bookingForm = document.getElementById('bookingForm');
+      const bookingFeedback = document.getElementById('bookingFeedback');
+      const waAdminNumber = '6281234567890';
+
+      if (bookingForm) {
+        bookingForm.addEventListener('submit', function (event) {
+          event.preventDefault();
+
+          const clientName = document.getElementById('clientName').value.trim();
+          const clientWhatsapp = document.getElementById('clientWhatsapp').value.trim();
+          const bookingPackage = document.getElementById('bookingPackage').value;
+          const rawDate = document.getElementById('eventDate').value;
+          const eventLocation = document.getElementById('eventLocation').value.trim();
+          const guestCount = document.getElementById('guestCount').value;
+          const eventNotes = document.getElementById('eventNotes').value.trim();
+
+          let formattedDate = rawDate;
+          if (rawDate) {
+            const parsedDate = new Date(`${rawDate}T00:00:00`);
+            if (!Number.isNaN(parsedDate.getTime())) {
+              formattedDate = new Intl.DateTimeFormat('id-ID', {
+                weekday: 'long',
+                day: 'numeric',
+                month: 'long',
+                year: 'numeric'
+              }).format(parsedDate);
+            }
+          }
+
+          const messageLines = [
+            'Halo Admin Laras Jiwa Wedding Organizer, saya ingin mengajukan pendaftaran & konfirmasi booking acara:',
+            '',
+            `*Nama Pasangan:* ${clientName}`,
+            `*No. WhatsApp:* ${clientWhatsapp}`,
+            `*Paket Dipilih:* ${bookingPackage}`,
+            `*Rencana Tanggal:* ${formattedDate}`,
+            `*Lokasi / Venue:* ${eventLocation}`,
+            `*Estimasi Tamu:* ${guestCount}`,
+            `*Catatan:* ${eventNotes || '-'}`,
+            '',
+            'Mohon bantuannya untuk konfirmasi ketersediaan jadwal serta info pembayaran DP. Terima kasih!'
+          ];
+
+          const waUrl = `https://wa.me/${waAdminNumber}?text=${encodeURIComponent(messageLines.join('\n'))}`;
+
+          if (bookingFeedback) {
+            bookingFeedback.innerHTML = '';
+            const textNode = document.createTextNode('Tab WhatsApp sedang dibuka untuk konfirmasi booking Anda. Jika tidak terbuka otomatis, ');
+            const linkEl = document.createElement('a');
+            linkEl.href = waUrl;
+            linkEl.target = '_blank';
+            linkEl.rel = 'noopener noreferrer';
+            linkEl.textContent = 'klik di sini untuk membuka WhatsApp';
+            bookingFeedback.appendChild(textNode);
+            bookingFeedback.appendChild(linkEl);
+            bookingFeedback.appendChild(document.createTextNode('.'));
+            bookingFeedback.classList.add('is-visible');
+          }
+
+          window.open(waUrl, '_blank', 'noopener,noreferrer');
+        });
+      }
+
+      document.querySelectorAll('[data-open-chat]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const chatToggle = document.querySelector('#n8n-chat .chat-window-toggle, .n8n-chat .chat-window-toggle, .chat-window-toggle');
+          const chatWindow = document.querySelector('#n8n-chat .chat-window, .n8n-chat .chat-window, .chat-window');
+          const isVisible = chatWindow && window.getComputedStyle(chatWindow).display !== 'none';
+
+          if (chatToggle && !isVisible) {
+            chatToggle.click();
+            return;
+          }
+
+          const chatInput = document.querySelector('#n8n-chat textarea, .chat-input textarea');
+          if (chatInput) {
+            chatInput.focus();
+          } else if (chatToggle) {
+            chatToggle.click();
+          }
+        });
+      });
+    })();
+  </script>
+
+  <!-- n8n Embedded Chat Widget -->
+  <script type="module">
+    import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+
+    createChat({
+      webhookUrl: 'http://localhost:5678/webhook/1a930ef7-36bc-4c16-881b-167ad23ffe1d/chat',
+      initialMessages: [
+        'Halo Kak! Selamat datang di Laras Jiwa Wedding Organizer.',
+        'Ada yang bisa dibantu soal paket wedding atau cek ketersediaan tanggal?'
+      ],
+      i18n: {
+        en: {
+          title: 'Laras Jiwa Wedding Organizer Assistant',
+          subtitle: 'Tanya paket & cek tanggal kosong',
+          inputPlaceholder: 'Ketik pesan kamu...',
+        }
+      }
+    });
+  </script>
+
+</body>
+</html>
