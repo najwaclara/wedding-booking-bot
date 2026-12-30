@@ -53,6 +53,31 @@
     }
   }
 
+  function escapeHtml(text) {
+    return String(text)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+
+  function formatAssistantHtml(rawText) {
+    const normalized = String(rawText || "").replace(/\r\n/g, "\n");
+    let safe = escapeHtml(normalized);
+
+    safe = safe
+      .replace(/^[ \t]*#{1,6}[ \t]+(.+)$/gm, "<strong>$1</strong>")
+      .replace(/^([ \t]*)[*-][ \t]+/gm, "$1• ")
+      .replace(/\*\*([^\n]+?)\*\*/g, "<strong>$1</strong>")
+      .replace(/__([^\n]+?)__/g, "<strong>$1</strong>")
+      .replace(/(^|[\s(])\*([^*\n]+?)\*(?=[\s.,!?:;)]|$)/g, "$1<em>$2</em>")
+      .replace(/`([^`\n]+?)`/g, "$1")
+      .replace(/\*\*/g, "");
+
+    return safe;
+  }
+
   function extractReply(payload) {
     if (!payload) return "";
     if (typeof payload === "string") return payload;
@@ -229,7 +254,11 @@
 
         const bubble = document.createElement("p");
         bubble.className = "cc-bubble" + (m.stopped ? " is-stopped" : "");
-        bubble.textContent = m.text;
+        if (m.role === "assistant" && !m.stopped) {
+          bubble.innerHTML = formatAssistantHtml(m.text);
+        } else {
+          bubble.textContent = m.text;
+        }
 
         row.appendChild(bubble);
         thread.appendChild(row);
@@ -249,14 +278,27 @@
       scrollToBottom();
     }
 
-    function openPanel() {
+    function setPrefillPrompt(text) {
+      if (typeof text !== "string") return;
+      input.value = text.slice(0, MAX_LENGTH);
+      autoGrow();
+      updateComposerState();
+    }
+
+    function openPanel(prefillText) {
+      if (typeof prefillText === "string") {
+        setPrefillPrompt(prefillText);
+      }
       isOpen = true;
       root.classList.add("is-open");
       panel.setAttribute("aria-hidden", "false");
       launcher.setAttribute("aria-expanded", "true");
       scrollToBottom();
       window.setTimeout(function () {
+        autoGrow();
         input.focus();
+        const len = input.value.length;
+        input.setSelectionRange(len, len);
       }, 80);
     }
 
@@ -399,6 +441,7 @@
 
     window.LarasJiwaChat = {
       open: openPanel,
+      openWithPrompt: openPanel,
       close: closePanel,
     };
 

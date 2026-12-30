@@ -106,8 +106,7 @@
                   </span>
                   <span class="aps-arrow" aria-hidden="true">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                      <line x1="5" y1="12" x2="19" y2="12" />
-                      <polyline points="12 5 19 12 12 19" />
+                      <polyline points="9 5 16 12 9 19" />
                     </svg>
                   </span>
                 </button>
@@ -197,7 +196,7 @@
         </div>
       </div>
 
-      <!-- 3. Layanan / Paket (aps-rooms dengan parallax foto) -->
+      <!-- 3. Layanan / Paket (Katalog Lengkap dari CSV) -->
       <div class="aps-rooms" id="paket">
         <div class="aps-rooms-head" data-aps-reveal>
           <div>
@@ -206,99 +205,21 @@
               Pendampingan hangat, dari lamaran hingga <em class="aps-italic">resepsi.</em>
             </h2>
           </div>
-          <div>
-            <a class="aps-full" href="booking.html">
-              Reservasi
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <line x1="5" y1="12" x2="19" y2="12" />
-                <polyline points="12 5 19 12 12 19" />
-              </svg>
-            </a>
-          </div>
         </div>
 
-        <ul class="aps-raster">
-          <li class="aps-room" data-aps-reveal>
-            <div class="aps-room-image">
-              <!-- Placeholder gambar Unsplash; ganti src dengan gambar lokal di ../assets/ jika tersedia -->
-              <img
-                src="https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=960&q=80"
-                alt="Koordinasi acara lamaran oleh Laras Jiwa Wedding Organizer"
-                width="960"
-                height="720"
-                loading="lazy"
-                decoding="async"
-                draggable="false"
-              />
+        <!-- Katalog Lengkap 10 Paket (sinkron dengan data/dummy_paket_wedding.csv) -->
+        <div class="pkg-catalog" data-aps-reveal>
+          <div class="pkg-catalog-head">
+            <div class="pkg-filters" role="group" aria-label="Filter kategori paket">
+              <button type="button" class="pkg-filter-btn is-active" data-pkg-filter="all" aria-pressed="true">Semua (10)</button>
+              <button type="button" class="pkg-filter-btn" data-pkg-filter="pernikahan" aria-pressed="false">Pernikahan</button>
+              <button type="button" class="pkg-filter-btn" data-pkg-filter="lamaran" aria-pressed="false">Lamaran</button>
+              <button type="button" class="pkg-filter-btn" data-pkg-filter="adat-resepsi" aria-pressed="false">Adat &amp; Resepsi</button>
             </div>
-            <p class="aps-room-art">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
-              </svg>
-              Lamaran &amp; Sangjit
-            </p>
-            <h3 class="aps-room-title">Engagement Package</h3>
-            <p class="aps-room-text">
-              Koordinasi acara lamaran yang intim dan tertata rapi bersama keluarga inti, mulai dari susunan acara hingga gladi bersih.
-            </p>
-            <p class="aps-room-note">Detail harga &amp; fasilitas lengkap silakan tanyakan lewat asisten chat.</p>
-            <a class="aps-room-link" href="booking.html?paket=Engagement%20Package">Pilih Paket Ini &rarr;</a>
-          </li>
+          </div>
 
-          <li class="aps-room" data-aps-reveal>
-            <div class="aps-room-image">
-              <!-- Placeholder gambar Unsplash; ganti src dengan gambar lokal di ../assets/ jika tersedia -->
-              <img
-                src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=960&q=80"
-                alt="Acara Intimate Wedding yang khidmat dan personal"
-                width="960"
-                height="720"
-                loading="lazy"
-                decoding="async"
-                draggable="false"
-              />
-            </div>
-            <p class="aps-room-art">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
-              </svg>
-              Skala Kecil &ndash; Menengah
-            </p>
-            <h3 class="aps-room-title">Intimate Wedding</h3>
-            <p class="aps-room-text">
-              Pendampingan penuh untuk perayaan pernikahan yang akrab dan personal, menjaga suasana tetap syahdu namun tepat waktu.
-            </p>
-            <p class="aps-room-note">Detail harga &amp; fasilitas lengkap silakan tanyakan lewat asisten chat.</p>
-            <a class="aps-room-link" href="booking.html?paket=Intimate%20Wedding">Pilih Paket Ini &rarr;</a>
-          </li>
-
-          <li class="aps-room" data-aps-reveal>
-            <div class="aps-room-image">
-              <!-- Placeholder gambar Unsplash; ganti src dengan gambar lokal di ../assets/ jika tersedia -->
-              <img
-                src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=960&q=80"
-                alt="Pengelolaan resepsi pernikahan skala penuh oleh tim profesional"
-                width="960"
-                height="720"
-                loading="lazy"
-                decoding="async"
-                draggable="false"
-              />
-            </div>
-            <p class="aps-room-art">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
-              </svg>
-              Layanan Menyeluruh
-            </p>
-            <h3 class="aps-room-title">Full Wedding Organizer</h3>
-            <p class="aps-room-text">
-              Manajemen vendor, technical meeting, hingga pengawalan hari-H secara menyeluruh dari persiapan pagi hingga resepsi usai.
-            </p>
-            <p class="aps-room-note">Detail harga &amp; fasilitas lengkap silakan tanyakan lewat asisten chat.</p>
-            <a class="aps-room-link" href="booking.html?paket=Full%20Wedding%20Organizer">Pilih Paket Ini &rarr;</a>
-          </li>
-        </ul>
+          <div class="pkg-grid" id="pkgCatalogGrid"></div>
+        </div>
       </div>
 
       <!-- Film Grain Canvas Overlay -->
@@ -333,59 +254,126 @@
           <p>Cek tanggal kosong terlebih dahulu di Asisten AI, lalu lanjutkan ke halaman Reservasi.</p>
         </div>
 
-        <div class="grid-3">
-          <article class="card" data-aps-reveal>
-            <div class="step-number">01</div>
-            <h3>1. Cek Paket &amp; Jadwal Kosong di AI Assistant</h3>
-            <p>
-              Klik ikon chat di pojok kanan bawah untuk menanyakan detail paket serta memastikan tanggal incaran Anda masih kosong (sistem 1 event per hari).
-            </p>
-          </article>
+        <div class="bk-stepper" id="bookingStepper" data-aps-reveal>
+          <div class="bk-stepper-nav" role="tablist" aria-label="Tahapan alur booking">
+            <button type="button" class="bk-step" role="tab" data-step="1" data-state="completed" aria-selected="false" aria-controls="bkPanel1">
+              <span class="bk-step-circle" aria-hidden="true">
+                <span class="bk-step-num">1</span>
+                <svg class="bk-step-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </span>
+              <span class="bk-step-meta">
+                <span class="bk-step-title">Langkah 1</span>
+                <span class="bk-step-desc">Cek Paket &amp; Jadwal AI</span>
+              </span>
+            </button>
 
-          <article class="card" data-aps-reveal>
-            <div class="step-number">02</div>
-            <h3>2. Isi Form Reservasi</h3>
-            <p>
-              Setelah tanggal dipastikan tersedia oleh Asisten AI, buka halaman <a href="booking.html" class="inline-link">Reservasi</a> dan lengkapi data rencana acara Anda.
-            </p>
-          </article>
+            <div class="bk-step-line is-completed" aria-hidden="true"></div>
 
-          <article class="card" data-aps-reveal>
-            <div class="step-number">03</div>
-            <h3>3. Konfirmasi &amp; DP via WhatsApp Admin</h3>
-            <p>
-              Data form otomatis diteruskan ke WhatsApp Admin kami untuk konfirmasi final jadwal serta proses administrasi pembayaran DP.
-            </p>
-          </article>
+            <button type="button" class="bk-step" role="tab" data-step="2" data-state="active" aria-selected="true" aria-controls="bkPanel2">
+              <span class="bk-step-circle" aria-hidden="true">
+                <span class="bk-step-num">2</span>
+                <svg class="bk-step-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </span>
+              <span class="bk-step-meta">
+                <span class="bk-step-title">Langkah 2</span>
+                <span class="bk-step-desc">Isi Form Reservasi</span>
+              </span>
+            </button>
+
+            <div class="bk-step-line" aria-hidden="true"></div>
+
+            <button type="button" class="bk-step" role="tab" data-step="3" data-state="upcoming" aria-selected="false" aria-controls="bkPanel3">
+              <span class="bk-step-circle" aria-hidden="true">
+                <span class="bk-step-num">3</span>
+                <svg class="bk-step-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </span>
+              <span class="bk-step-meta">
+                <span class="bk-step-title">Langkah 3</span>
+                <span class="bk-step-desc">Konfirmasi &amp; DP</span>
+              </span>
+            </button>
+          </div>
+
+          <div class="bk-stepper-body">
+            <div class="bk-panel" id="bkPanel1" role="tabpanel" data-step-panel="1" hidden>
+              <p class="bk-panel-text">
+                Buka Asisten AI di pojok kanan bawah untuk menanyakan rincian paket dan memastikan tanggal acara incaran Anda masih kosong (sistem 1 event per hari).
+              </p>
+              <div class="bk-panel-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-open-chat>Tanya Asisten AI</button>
+                <button type="button" class="bk-next-link" data-goto-step="2">
+                  Lanjut Langkah 2
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="bk-panel is-active" id="bkPanel2" role="tabpanel" data-step-panel="2">
+              <p class="bk-panel-text">
+                Setelah tanggal dipastikan tersedia oleh Asisten AI, buka halaman <a href="booking.html" class="inline-link">Reservasi</a> untuk melengkapi detail nama pasangan, paket, tanggal, dan venue.
+              </p>
+              <div class="bk-panel-actions">
+                <button type="button" class="bk-next-link" data-goto-step="1">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                  </svg>
+                  Langkah 1
+                </button>
+                <a href="booking.html" class="btn btn-primary btn-sm">Buka Form Reservasi</a>
+                <button type="button" class="bk-next-link" data-goto-step="3">
+                  Langkah 3
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="bk-panel" id="bkPanel3" role="tabpanel" data-step-panel="3" hidden>
+              <p class="bk-panel-text">
+                Data dari form reservasi otomatis diteruskan ke WhatsApp Admin kami untuk konfirmasi final jadwal serta proses administrasi pembayaran DP.
+              </p>
+              <div class="bk-panel-actions">
+                <button type="button" class="bk-next-link" data-goto-step="2">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                  </svg>
+                  Langkah 2
+                </button>
+                <a
+                  href="https://wa.me/6281234567890?text=Halo%20Admin%20Laras%20Jiwa%20WO,%20saya%20ingin%20konfirmasi%20jadwal%20dan%20pembayaran%20DP."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                >
+                  Chat WhatsApp Admin
+                </a>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- 6. CTA Penutup -->
-    <section class="section-pad section-elevated" id="kontak">
+    <!-- 6. Closing Statement -->
+    <section class="section-pad section-elevated closing-section" id="penutup" aria-label="Pernyataan penutup">
       <div class="container">
-        <div class="cta-box" data-aps-reveal>
-          <span class="aps-label">Siap Memulai Persiapan?</span>
-          <h2>Cek Jadwal Dulu, Lalu Kunci <em class="aps-italic">Tanggal Anda</em></h2>
-          <p>
-            Karena kami hanya melayani satu event setiap harinya, pastikan tanggal acara Anda masih tersedia di Asisten AI sebelum melanjutkan ke halaman Reservasi.
+        <div class="closing-statement" data-aps-reveal>
+          <span class="aps-label">Laras Jiwa Wedding Organizer</span>
+          <h2 class="closing-quote">
+            &ldquo;Setiap cerita cinta layak dirayakan dengan tenang, hangat, dan penuh <em class="aps-italic">makna.</em>&rdquo;
+          </h2>
+          <p class="closing-sub">
+            Kami siap mendampingi Anda sejak langkah pertama hingga momen terindah di pelaminan.
           </p>
-          <div class="cta-actions">
-            <button type="button" class="btn btn-outline" data-open-chat>
-              1. Cek Jadwal di Asisten AI
-            </button>
-            <a href="booking.html" class="btn btn-primary">
-              2. Reservasi Sekarang
-            </a>
-            <a
-              class="btn btn-outline"
-              href="https://wa.me/6281234567890?text=Halo%20Admin%20Laras%20Jiwa%20WO,%20saya%20ingin%20konfirmasi%20jadwal%20dan%20booking%20paket."
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Chat WhatsApp Admin
-            </a>
-          </div>
         </div>
       </div>
     </section>
@@ -472,9 +460,11 @@
     </div>
   </footer>
 
-  <!-- Interaksi: Scroll-drive hero, scrolling testimoni, footer, & menu mobile -->
+  <!-- Interaksi: Scroll-drive hero, katalog paket, scrolling testimoni, footer, & menu mobile -->
   <script src="js/arrival-wedding-scroll.js"></script>
+  <script src="js/packages-catalog.js"></script>
   <script src="js/scrolling-testimonials.js"></script>
+  <script src="js/booking-stepper.js"></script>
   <script src="js/footer-section.js"></script>
   <script>
     (function () {

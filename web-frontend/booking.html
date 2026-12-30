@@ -50,8 +50,16 @@
   <main>
     <section class="booking-page">
       <div class="container">
+        <div class="booking-topbar">
+          <a href="index.html" class="back-link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+            Kembali ke Beranda
+          </a>
+        </div>
+
         <div class="booking-page-header">
-          <a href="index.html" class="back-link">&larr; Kembali ke Beranda</a>
           <span class="aps-label">Reservasi</span>
           <h1>Ajukan Booking &amp; Konfirmasi Jadwal</h1>
           <p>
@@ -85,14 +93,38 @@
               />
             </div>
 
-            <div class="form-group">
-              <label for="bookingPackage">Pilihan Paket <span class="form-required">*</span></label>
-              <select id="bookingPackage" name="bookingPackage" class="form-control" required>
-                <option value="" disabled selected>Pilih paket layanan...</option>
-                <option value="Engagement Package">Engagement Package</option>
-                <option value="Intimate Wedding">Intimate Wedding</option>
-                <option value="Full Wedding Organizer">Full Wedding Organizer</option>
-              </select>
+            <div class="form-group form-group-full">
+              <label for="bookingPackageTrigger">Pilihan Paket <span class="form-required">*</span></label>
+              <div class="bk-select" id="bookingPackageBox">
+                <select id="bookingPackage" name="bookingPackage" class="bk-select-native" tabindex="-1" aria-hidden="true">
+                  <option value="">Pilih paket layanan...</option>
+                  <option value="Engagement Package" data-category="Lamaran" data-price="Rp 8.000.000">Engagement Package</option>
+                  <option value="Silver Engagement" data-category="Lamaran" data-price="Rp 12.000.000">Silver Engagement</option>
+                  <option value="Intimate Wedding" data-category="Pernikahan" data-price="Rp 15.000.000">Intimate Wedding</option>
+                  <option value="Akad & Intimate Reception" data-category="Adat & Resepsi" data-price="Rp 22.000.000">Akad &amp; Intimate Reception</option>
+                  <option value="Silver Wedding" data-category="Pernikahan" data-price="Rp 25.000.000">Silver Wedding</option>
+                  <option value="Wedding Reception" data-category="Adat & Resepsi" data-price="Rp 35.000.000">Wedding Reception</option>
+                  <option value="Gold Wedding" data-category="Pernikahan" data-price="Rp 40.000.000">Gold Wedding</option>
+                  <option value="Traditional Wedding" data-category="Adat & Resepsi" data-price="Rp 50.000.000">Traditional Wedding</option>
+                  <option value="Platinum Wedding" data-category="Pernikahan" data-price="Rp 65.000.000">Platinum Wedding</option>
+                  <option value="Full Wedding Service" data-category="Pernikahan" data-price="Rp 85.000.000">Full Wedding Service</option>
+                </select>
+                <button
+                  type="button"
+                  id="bookingPackageTrigger"
+                  class="form-control bk-select-trigger"
+                  aria-haspopup="listbox"
+                  aria-expanded="false"
+                  aria-controls="bookingPackageList"
+                >
+                  <span class="bk-select-value is-placeholder">Pilih paket layanan...</span>
+                  <svg class="bk-select-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </button>
+                <div class="bk-select-menu" id="bookingPackageList" role="listbox" aria-label="Daftar pilihan paket" hidden></div>
+              </div>
+              <p class="bk-field-error" id="bookingPackageError" role="alert"></p>
             </div>
 
             <div class="form-group">
@@ -118,15 +150,31 @@
               />
             </div>
 
-            <div class="form-group">
-              <label for="guestCount">Perkiraan Jumlah Tamu</label>
-              <select id="guestCount" name="guestCount" class="form-control">
-                <option value="Belum ditentukan">Pilih estimasi tamu (opsional)</option>
-                <option value="Kurang dari 100 tamu">&lt; 100 tamu (Intimate)</option>
-                <option value="100 - 300 tamu">100 &ndash; 300 tamu</option>
-                <option value="300 - 500 tamu">300 &ndash; 500 tamu</option>
-                <option value="Lebih dari 500 tamu">&gt; 500 tamu</option>
-              </select>
+            <div class="form-group form-group-full">
+              <label for="guestCountTrigger">Perkiraan Jumlah Tamu</label>
+              <div class="bk-select" id="guestCountBox">
+                <select id="guestCount" name="guestCount" class="bk-select-native" tabindex="-1" aria-hidden="true">
+                  <option value="Belum ditentukan" data-label="Pilih estimasi tamu (opsional)" data-sub="Belum ditentukan">Pilih estimasi tamu (opsional)</option>
+                  <option value="Kurang dari 100 tamu" data-label="< 100 tamu" data-sub="Konsep Intimate">&lt; 100 tamu</option>
+                  <option value="100 - 300 tamu" data-label="100 – 300 tamu" data-sub="Semi-Intimate">100 &ndash; 300 tamu</option>
+                  <option value="300 - 500 tamu" data-label="300 – 500 tamu" data-sub="Resepsi Menengah">300 &ndash; 500 tamu</option>
+                  <option value="Lebih dari 500 tamu" data-label="> 500 tamu" data-sub="Grand Reception">&gt; 500 tamu</option>
+                </select>
+                <button
+                  type="button"
+                  id="guestCountTrigger"
+                  class="form-control bk-select-trigger"
+                  aria-haspopup="listbox"
+                  aria-expanded="false"
+                  aria-controls="guestCountList"
+                >
+                  <span class="bk-select-value is-placeholder">Pilih estimasi tamu (opsional)</span>
+                  <svg class="bk-select-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </button>
+                <div class="bk-select-menu" id="guestCountList" role="listbox" aria-label="Daftar perkiraan jumlah tamu" hidden></div>
+              </div>
             </div>
 
             <div class="form-group form-group-full">
@@ -284,16 +332,195 @@
         eventDateInput.min = `${yyyy}-${mm}-${dd}`;
       }
 
-      // Pre-select paket jika dibuka lewat query ?paket=...
-      const packageSelect = document.getElementById('bookingPackage');
-      const urlParams = new URLSearchParams(window.location.search);
-      const requestedPackage = urlParams.get('paket');
-      if (packageSelect && requestedPackage) {
-        const matchedOption = Array.from(packageSelect.options).find(function (option) {
-          return option.value.toLowerCase() === requestedPackage.toLowerCase();
+      // Helper reusable untuk custom dropdown (Pilihan Paket & Perkiraan Jumlah Tamu)
+      const openDropdownClosers = [];
+
+      function createCustomSelect(config) {
+        const select = document.getElementById(config.selectId);
+        const box = document.getElementById(config.boxId);
+        const trigger = document.getElementById(config.triggerId);
+        const menu = document.getElementById(config.menuId);
+        const errorEl = config.errorId ? document.getElementById(config.errorId) : null;
+
+        if (!select || !box || !trigger || !menu) return null;
+
+        function setOpen(open) {
+          if (open) {
+            openDropdownClosers.forEach(function (closeFn) {
+              closeFn();
+            });
+          }
+          box.classList.toggle('is-open', open);
+          trigger.setAttribute('aria-expanded', String(open));
+          menu.hidden = !open;
+        }
+
+        openDropdownClosers.push(function () {
+          box.classList.remove('is-open');
+          trigger.setAttribute('aria-expanded', 'false');
+          menu.hidden = true;
         });
-        if (matchedOption) {
-          packageSelect.value = matchedOption.value;
+
+        function sync() {
+          const valueEl = trigger.querySelector('.bk-select-value');
+          const selectedOption = select.options[select.selectedIndex];
+          const isPlaceholder =
+            !selectedOption ||
+            !selectedOption.value ||
+            selectedOption.value === config.placeholderValue;
+
+          if (valueEl) {
+            if (isPlaceholder) {
+              valueEl.className = 'bk-select-value is-placeholder';
+              valueEl.textContent = config.placeholderText;
+            } else {
+              const titleText = selectedOption.dataset.label || selectedOption.value;
+              const metaText = config.getTriggerMeta ? config.getTriggerMeta(selectedOption) : '';
+              valueEl.className = 'bk-select-value';
+              valueEl.innerHTML = '';
+
+              const nameSpan = document.createElement('span');
+              nameSpan.className = 'bk-select-chosen-name';
+              nameSpan.textContent = titleText;
+              valueEl.appendChild(nameSpan);
+
+              if (metaText) {
+                const metaSpan = document.createElement('span');
+                metaSpan.className = 'bk-select-chosen-meta';
+                metaSpan.textContent = metaText;
+                valueEl.appendChild(metaSpan);
+              }
+            }
+          }
+
+          menu.querySelectorAll('.bk-select-option').forEach(function (btn) {
+            const active = btn.dataset.value === select.value;
+            btn.classList.toggle('is-selected', active);
+            btn.setAttribute('aria-selected', String(active));
+          });
+        }
+
+        Array.from(select.options).forEach(function (opt) {
+          if (config.skipEmpty && !opt.value) return;
+
+          const itemBtn = document.createElement('button');
+          itemBtn.type = 'button';
+          itemBtn.className = 'bk-select-option';
+          itemBtn.setAttribute('role', 'option');
+          itemBtn.setAttribute('aria-selected', 'false');
+          itemBtn.dataset.value = opt.value;
+
+          const mainCol = document.createElement('span');
+          mainCol.className = 'bk-select-opt-main';
+
+          const titleEl = document.createElement('span');
+          titleEl.className = 'bk-select-opt-title';
+          titleEl.textContent = opt.dataset.label || opt.value;
+          mainCol.appendChild(titleEl);
+
+          const subText = config.getOptionSub ? config.getOptionSub(opt) : '';
+          if (subText) {
+            const subEl = document.createElement('span');
+            subEl.className = 'bk-select-opt-sub';
+            subEl.textContent = subText;
+            mainCol.appendChild(subEl);
+          }
+
+          itemBtn.appendChild(mainCol);
+
+          const rightText = config.getOptionRight ? config.getOptionRight(opt) : '';
+          if (rightText) {
+            const rightCol = document.createElement('span');
+            rightCol.className = 'bk-select-opt-right';
+
+            const rightEl = document.createElement('span');
+            rightEl.className = 'bk-select-opt-price';
+            rightEl.textContent = rightText;
+            rightCol.appendChild(rightEl);
+            itemBtn.appendChild(rightCol);
+          }
+
+          itemBtn.addEventListener('click', function () {
+            select.value = opt.value;
+            box.classList.remove('is-invalid');
+            if (errorEl) errorEl.textContent = '';
+            sync();
+            setOpen(false);
+            trigger.focus();
+          });
+
+          menu.appendChild(itemBtn);
+        });
+
+        trigger.addEventListener('click', function () {
+          setOpen(menu.hidden);
+        });
+
+        document.addEventListener('click', function (event) {
+          if (!menu.hidden && !box.contains(event.target)) {
+            setOpen(false);
+          }
+        });
+
+        document.addEventListener('keydown', function (event) {
+          if (event.key === 'Escape' && !menu.hidden) {
+            setOpen(false);
+            trigger.focus();
+          }
+        });
+
+        sync();
+        return { select: select, box: box, trigger: trigger, errorEl: errorEl, setOpen: setOpen, sync: sync };
+      }
+
+      const packageControl = createCustomSelect({
+        selectId: 'bookingPackage',
+        boxId: 'bookingPackageBox',
+        triggerId: 'bookingPackageTrigger',
+        menuId: 'bookingPackageList',
+        errorId: 'bookingPackageError',
+        placeholderValue: '',
+        placeholderText: 'Pilih paket layanan...',
+        skipEmpty: true,
+        getTriggerMeta: function (opt) {
+          return opt.dataset.price || '';
+        },
+        getOptionSub: function (opt) {
+          return opt.dataset.category || '';
+        },
+        getOptionRight: function (opt) {
+          return opt.dataset.price || '';
+        }
+      });
+
+      createCustomSelect({
+        selectId: 'guestCount',
+        boxId: 'guestCountBox',
+        triggerId: 'guestCountTrigger',
+        menuId: 'guestCountList',
+        placeholderValue: 'Belum ditentukan',
+        placeholderText: 'Pilih estimasi tamu (opsional)',
+        skipEmpty: false,
+        getTriggerMeta: function (opt) {
+          return opt.dataset.sub || '';
+        },
+        getOptionSub: function (opt) {
+          return opt.dataset.sub || '';
+        }
+      });
+
+      const packageSelect = packageControl ? packageControl.select : document.getElementById('bookingPackage');
+      if (packageSelect && packageControl) {
+        const urlParams = new URLSearchParams(window.location.search);
+        const requestedPackage = urlParams.get('paket');
+        if (requestedPackage) {
+          const matchedOption = Array.from(packageSelect.options).find(function (option) {
+            return option.value.toLowerCase() === requestedPackage.toLowerCase();
+          });
+          if (matchedOption) {
+            packageSelect.value = matchedOption.value;
+            packageControl.sync();
+          }
         }
       }
 
@@ -305,6 +532,22 @@
       if (bookingForm) {
         bookingForm.addEventListener('submit', function (event) {
           event.preventDefault();
+
+          if (packageSelect && !packageSelect.value) {
+            if (packageControl) {
+              packageControl.box.classList.add('is-invalid');
+              if (packageControl.errorEl) {
+                packageControl.errorEl.textContent = 'Silakan pilih paket layanan terlebih dahulu.';
+              }
+              packageControl.setOpen(true);
+              packageControl.trigger.focus();
+            }
+            return;
+          }
+
+          if (!bookingForm.reportValidity()) {
+            return;
+          }
 
           const clientName = document.getElementById('clientName').value.trim();
           const clientWhatsapp = document.getElementById('clientWhatsapp').value.trim();
