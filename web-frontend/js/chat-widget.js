@@ -1,6 +1,6 @@
 (function () {
   const WEBHOOK_URL =
-    "https://scales-requests-alignment-knock.trycloudflare.com";
+    "https://scales-requests-alignment-knock.trycloudflare.com/webhook/1a930ef7-36bc-4c16-881b-167ad23ffe1d/chat";
   const MAX_LENGTH = 1000;
   const SESSION_KEY = "lj_n8n_chat_session_id";
   const HISTORY_KEY = "lj_n8n_chat_history";
